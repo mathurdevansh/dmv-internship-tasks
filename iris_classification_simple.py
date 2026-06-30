@@ -1,4 +1,5 @@
 # P3: Iris Flower Classification (Simple Version)
+# Uses pandas, numpy, matplotlib + a bit of scikit-learn for the actual model
 
 import pandas as pd
 import numpy as np
